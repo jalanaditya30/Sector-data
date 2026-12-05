@@ -1,14 +1,149 @@
 {
- "current": "2026-11-28",
- "previous": "2026-11-21",
+ "current": "2026-12-05",
+ "previous": "2026-11-28",
  "first_run": false,
  "entered": [
   {
-   "nse": "SANSERA",
-   "name": "Sansera Enginee.",
+   "nse": "MACPOWER",
+   "name": "Macpower CNC",
+   "sector": "Industrial Manufacturing",
+   "rank": 6,
+   "momentum_12_1_pct": 153.6
+  },
+  {
+   "nse": "SALSTEEL",
+   "name": "S.A.L Steel",
+   "sector": "Ferrous Metals",
+   "rank": 17,
+   "momentum_12_1_pct": 117.1
+  },
+  {
+   "nse": "SMSPHARMA",
+   "name": "SMS Pharma.",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "rank": 52,
+   "momentum_12_1_pct": 71.7
+  },
+  {
+   "nse": "GLAND",
+   "name": "Gland Pharma",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "rank": 61,
+   "momentum_12_1_pct": 65.9
+  },
+  {
+   "nse": "APOLLOPIPE",
+   "name": "Apollo Pipes",
+   "sector": "Industrial Products",
+   "rank": 62,
+   "momentum_12_1_pct": 64.7
+  },
+  {
+   "nse": "UNIPARTS",
+   "name": "Uniparts India",
    "sector": "Auto Components",
-   "rank": 1,
-   "momentum_12_1_pct": 196.3
+   "rank": 65,
+   "momentum_12_1_pct": 63.1
+  },
+  {
+   "nse": "ALIVUS",
+   "name": "Alivus Life",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "rank": 67,
+   "momentum_12_1_pct": 61.7
+  },
+  {
+   "nse": "KRISHNADEF",
+   "name": "Krishna Defence",
+   "sector": "Aerospace & Defense",
+   "rank": 72,
+   "momentum_12_1_pct": 60.3
+  },
+  {
+   "nse": "DIVISLAB",
+   "name": "Divi's Lab.",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "rank": 74,
+   "momentum_12_1_pct": 57.0
+  },
+  {
+   "nse": "DYNAMATECH",
+   "name": "Dynamatic Tech.",
+   "sector": "Industrial Manufacturing",
+   "rank": 77,
+   "momentum_12_1_pct": 56.6
+  },
+  {
+   "nse": "CEIGALL",
+   "name": "Ceigall India",
+   "sector": "Construction",
+   "rank": 80,
+   "momentum_12_1_pct": 56.2
+  },
+  {
+   "nse": "KDDL",
+   "name": "KDDL Ltd",
+   "sector": "Consumer Durables",
+   "rank": 83,
+   "momentum_12_1_pct": 55.1
+  },
+  {
+   "nse": "AUROPHARMA",
+   "name": "Aurobindo Pharma",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "rank": 84,
+   "momentum_12_1_pct": 54.8
+  },
+  {
+   "nse": "SATIN",
+   "name": "Satin Creditcare",
+   "sector": "Finance",
+   "rank": 86,
+   "momentum_12_1_pct": 54.3
+  },
+  {
+   "nse": "TIPSMUSIC",
+   "name": "Tips Music",
+   "sector": "Entertainment",
+   "rank": 87,
+   "momentum_12_1_pct": 52.6
+  }
+ ],
+ "exited": [
+  {
+   "nse": "RATNAVEER",
+   "name": "Ratnaveer Precis",
+   "sector": "Industrial Products",
+   "rank": 12,
+   "momentum_12_1_pct": 132.3
+  },
+  {
+   "nse": "SPORTKING",
+   "name": "Sportking India",
+   "sector": "Textiles & Apparels",
+   "rank": 14,
+   "momentum_12_1_pct": 119.4
+  },
+  {
+   "nse": "SENORES",
+   "name": "Senores Pharma.",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "rank": 45,
+   "momentum_12_1_pct": 79.7
+  },
+  {
+   "nse": "RRKABEL",
+   "name": "R R Kabel",
+   "sector": "Industrial Products",
+   "rank": 53,
+   "momentum_12_1_pct": 76.1
+  },
+  {
+   "nse": "SGFIN",
+   "name": "SG Finserve",
+   "sector": "Finance",
+   "rank": 59,
+   "momentum_12_1_pct": 70.1
   },
   {
    "nse": "STYLAMIND",
@@ -18,18 +153,11 @@
    "momentum_12_1_pct": 69.7
   },
   {
-   "nse": "HONASA",
-   "name": "Honasa Consumer",
-   "sector": "Personal Products",
-   "rank": 71,
-   "momentum_12_1_pct": 62.9
-  },
-  {
-   "nse": "LUMAXTECH",
-   "name": "Lumax Auto Tech.",
-   "sector": "Auto Components",
-   "rank": 73,
-   "momentum_12_1_pct": 62.0
+   "nse": "CONFIPET",
+   "name": "Confidence Petro",
+   "sector": "Gas",
+   "rank": 65,
+   "momentum_12_1_pct": 69.2
   },
   {
    "nse": "KROSS",
@@ -39,17 +167,17 @@
    "momentum_12_1_pct": 61.5
   },
   {
-   "nse": "CENTUM",
-   "name": "Centum Electron",
-   "sector": "Aerospace & Defense",
-   "rank": 77,
-   "momentum_12_1_pct": 60.7
+   "nse": "RAIN",
+   "name": "Rain Industries",
+   "sector": "Chemicals & Petrochemicals",
+   "rank": 78,
+   "momentum_12_1_pct": 60.4
   },
   {
-   "nse": "ICIL",
-   "name": "Indo Count Inds.",
-   "sector": "Textiles & Apparels",
-   "rank": 79,
+   "nse": "ATLANTAELE",
+   "name": "Atlanta Electric",
+   "sector": "Electrical Equipment",
+   "rank": 80,
    "momentum_12_1_pct": 60.1
   },
   {
@@ -67,25 +195,11 @@
    "momentum_12_1_pct": 58.6
   },
   {
-   "nse": "GHCLTEXTIL",
-   "name": "GHCL Textiles",
-   "sector": "Textiles & Apparels",
-   "rank": 83,
-   "momentum_12_1_pct": 58.0
-  },
-  {
    "nse": "AZAD",
    "name": "Azad Engineering",
    "sector": "Electrical Equipment",
    "rank": 84,
    "momentum_12_1_pct": 57.5
-  },
-  {
-   "nse": "AKUMS",
-   "name": "Akums Drugs",
-   "sector": "Pharmaceuticals & Biotechnology",
-   "rank": 85,
-   "momentum_12_1_pct": 56.5
   },
   {
    "nse": "SAMBHV",
@@ -95,251 +209,194 @@
    "momentum_12_1_pct": 55.7
   }
  ],
- "exited": [
-  {
-   "nse": "SOUTHBANK",
-   "name": "South Ind.Bank",
-   "sector": "Banks",
-   "rank": 56,
-   "momentum_12_1_pct": 72.6
-  },
-  {
-   "nse": "TATVA",
-   "name": "Tatva Chintan",
-   "sector": "Chemicals & Petrochemicals",
-   "rank": 57,
-   "momentum_12_1_pct": 72.0
-  },
-  {
-   "nse": "DYNAMATECH",
-   "name": "Dynamatic Tech.",
-   "sector": "Industrial Manufacturing",
-   "rank": 68,
-   "momentum_12_1_pct": 64.8
-  },
-  {
-   "nse": "BAJAJCON",
-   "name": "Bajaj Consumer",
-   "sector": "Personal Products",
-   "rank": 70,
-   "momentum_12_1_pct": 64.1
-  },
-  {
-   "nse": "AEGISLOG",
-   "name": "Aegis Logistics",
-   "sector": "Gas",
-   "rank": 71,
-   "momentum_12_1_pct": 64.0
-  },
-  {
-   "nse": "KARURVYSYA",
-   "name": "Karur Vysya Bank",
-   "sector": "Banks",
-   "rank": 72,
-   "momentum_12_1_pct": 63.9
-  },
-  {
-   "nse": "DCBBANK",
-   "name": "DCB Bank",
-   "sector": "Banks",
-   "rank": 75,
-   "momentum_12_1_pct": 62.3
-  },
-  {
-   "nse": "NEOGEN",
-   "name": "Neogen Chemicals",
-   "sector": "Chemicals & Petrochemicals",
-   "rank": 78,
-   "momentum_12_1_pct": 61.6
-  },
-  {
-   "nse": "FEDERALBNK",
-   "name": "Federal Bank",
-   "sector": "Banks",
-   "rank": 80,
-   "momentum_12_1_pct": 60.2
-  },
-  {
-   "nse": "GAEL",
-   "name": "Guj. Ambuja Exp",
-   "sector": "Agricultural Food & other Products",
-   "rank": 82,
-   "momentum_12_1_pct": 58.8
-  },
-  {
-   "nse": "BBOX",
-   "name": "Black Box",
-   "sector": "IT - Services",
-   "rank": 83,
-   "momentum_12_1_pct": 58.7
-  },
-  {
-   "nse": "SMSPHARMA",
-   "name": "SMS Pharma.",
-   "sector": "Pharmaceuticals & Biotechnology",
-   "rank": 85,
-   "momentum_12_1_pct": 58.6
-  },
-  {
-   "nse": "UNIPARTS",
-   "name": "Uniparts India",
-   "sector": "Auto Components",
-   "rank": 86,
-   "momentum_12_1_pct": 58.2
-  }
- ],
  "moved": [
   {
-   "nse": "KTKBANK",
-   "name": "Karnataka Bank",
-   "sector": "Banks",
-   "rank": 62,
-   "momentum_12_1_pct": 70.0,
-   "prev_rank": 33,
-   "delta": -29
+   "nse": "UNIMECH",
+   "name": "Unimech Aero.",
+   "sector": "Aerospace & Defense",
+   "rank": 85,
+   "momentum_12_1_pct": 54.4,
+   "prev_rank": 44,
+   "delta": -41
   },
   {
-   "nse": "IBULLSLTD",
-   "name": "Indiabulls",
-   "sector": "Commercial Services & Supplies",
-   "rank": 54,
-   "momentum_12_1_pct": 74.0,
-   "prev_rank": 27,
-   "delta": -27
+   "nse": "LUMAXTECH",
+   "name": "Lumax Auto Tech.",
+   "sector": "Auto Components",
+   "rank": 41,
+   "momentum_12_1_pct": 79.1,
+   "prev_rank": 73,
+   "delta": 32
+  },
+  {
+   "nse": "WELSPUNLIV",
+   "name": "Welspun Living",
+   "sector": "Textiles & Apparels",
+   "rank": 22,
+   "momentum_12_1_pct": 97.3,
+   "prev_rank": 52,
+   "delta": 30
+  },
+  {
+   "nse": "KRISHANA",
+   "name": "Krishana Phosch.",
+   "sector": "Fertilizers & Agrochemicals",
+   "rank": 13,
+   "momentum_12_1_pct": 126.6,
+   "prev_rank": 40,
+   "delta": 27
+  },
+  {
+   "nse": "MCX",
+   "name": "Multi Comm. Exc.",
+   "sector": "Capital Markets",
+   "rank": 28,
+   "momentum_12_1_pct": 91.9,
+   "prev_rank": 55,
+   "delta": 27
+  },
+  {
+   "nse": "MBAPL",
+   "name": "M B Agro Prod.",
+   "sector": "Fertilizers & Agrochemicals",
+   "rank": 14,
+   "momentum_12_1_pct": 125.3,
+   "prev_rank": 39,
+   "delta": 25
   },
   {
    "nse": "PFOCUS",
    "name": "Prime Focus",
    "sector": "Entertainment",
-   "rank": 47,
-   "momentum_12_1_pct": 78.5,
-   "prev_rank": 73,
-   "delta": 26
+   "rank": 71,
+   "momentum_12_1_pct": 60.8,
+   "prev_rank": 47,
+   "delta": -24
+  },
+  {
+   "nse": "IBULLSLTD",
+   "name": "Indiabulls",
+   "sector": "Commercial Services & Supplies",
+   "rank": 78,
+   "momentum_12_1_pct": 56.4,
+   "prev_rank": 54,
+   "delta": -24
+  },
+  {
+   "nse": "SMLMAH",
+   "name": "SML Mahindra",
+   "sector": "Agricultural, Commercial & Construction Vehicles",
+   "rank": 81,
+   "momentum_12_1_pct": 55.5,
+   "prev_rank": 57,
+   "delta": -24
+  },
+  {
+   "nse": "AKUMS",
+   "name": "Akums Drugs",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "rank": 63,
+   "momentum_12_1_pct": 64.1,
+   "prev_rank": 85,
+   "delta": 22
+  },
+  {
+   "nse": "GNA",
+   "name": "GNA Axles",
+   "sector": "Auto Components",
+   "rank": 50,
+   "momentum_12_1_pct": 73.0,
+   "prev_rank": 31,
+   "delta": -19
   },
   {
    "nse": "RISHABH",
    "name": "Rishabh Instrum.",
    "sector": "Electrical Equipment",
-   "rank": 60,
-   "momentum_12_1_pct": 70.1,
-   "prev_rank": 34,
-   "delta": -26
-  },
-  {
-   "nse": "ATLANTAELE",
-   "name": "Atlanta Electric",
-   "sector": "Electrical Equipment",
-   "rank": 80,
-   "momentum_12_1_pct": 60.1,
-   "prev_rank": 54,
-   "delta": -26
-  },
-  {
-   "nse": "SONACOMS",
-   "name": "Sona BLW Precis.",
-   "sector": "Auto Components",
-   "rank": 36,
-   "momentum_12_1_pct": 85.8,
+   "rank": 79,
+   "momentum_12_1_pct": 56.4,
    "prev_rank": 60,
-   "delta": 24
+   "delta": -19
   },
   {
-   "nse": "CONFIPET",
-   "name": "Confidence Petro",
-   "sector": "Gas",
-   "rank": 65,
-   "momentum_12_1_pct": 69.2,
-   "prev_rank": 42,
-   "delta": -23
+   "nse": "NAVINFLUOR",
+   "name": "Navin Fluo.Intl.",
+   "sector": "Chemicals & Petrochemicals",
+   "rank": 56,
+   "momentum_12_1_pct": 69.4,
+   "prev_rank": 74,
+   "delta": 18
   },
   {
-   "nse": "SGFIN",
-   "name": "SG Finserve",
-   "sector": "Finance",
-   "rank": 59,
-   "momentum_12_1_pct": 70.1,
-   "prev_rank": 81,
-   "delta": 22
+   "nse": "CENTUM",
+   "name": "Centum Electron",
+   "sector": "Aerospace & Defense",
+   "rank": 60,
+   "momentum_12_1_pct": 66.8,
+   "prev_rank": 77,
+   "delta": 17
   },
   {
-   "nse": "SETL",
-   "name": "Standard Engineering Technology",
-   "sector": "Industrial Manufacturing",
-   "rank": 20,
-   "momentum_12_1_pct": 108.7,
-   "prev_rank": 39,
-   "delta": 19
-  },
-  {
-   "nse": "WSTCSTPAPR",
-   "name": "West Coast Paper",
-   "sector": "Paper, Forest & Jute Products",
-   "rank": 46,
-   "momentum_12_1_pct": 79.1,
-   "prev_rank": 65,
-   "delta": 19
-  },
-  {
-   "nse": "ARVIND",
-   "name": "Arvind Ltd",
+   "nse": "PGIL",
+   "name": "Pearl Global Ind",
    "sector": "Textiles & Apparels",
-   "rank": 69,
-   "momentum_12_1_pct": 64.1,
-   "prev_rank": 51,
-   "delta": -18
-  },
-  {
-   "nse": "HAPPYFORGE",
-   "name": "Happy Forgings",
-   "sector": "Industrial Products",
-   "rank": 37,
-   "momentum_12_1_pct": 85.1,
-   "prev_rank": 20,
-   "delta": -17
-  },
-  {
-   "nse": "RRKABEL",
-   "name": "R R Kabel",
-   "sector": "Industrial Products",
-   "rank": 53,
-   "momentum_12_1_pct": 76.1,
-   "prev_rank": 37,
-   "delta": -16
-  },
-  {
-   "nse": "ONEPOINT",
-   "name": "One Point One",
-   "sector": "Commercial Services & Supplies",
-   "rank": 68,
-   "momentum_12_1_pct": 64.2,
-   "prev_rank": 84,
+   "rank": 26,
+   "momentum_12_1_pct": 94.4,
+   "prev_rank": 42,
    "delta": 16
   },
   {
-   "nse": "SYRMA",
-   "name": "Syrma SGS Tech.",
-   "sector": "Industrial Manufacturing",
-   "rank": 25,
-   "momentum_12_1_pct": 95.0,
-   "prev_rank": 40,
+   "nse": "KIRLOSENG",
+   "name": "Kirloskar Oil",
+   "sector": "Industrial Products",
+   "rank": 35,
+   "momentum_12_1_pct": 83.2,
+   "prev_rank": 19,
+   "delta": -16
+  },
+  {
+   "nse": "HONASA",
+   "name": "Honasa Consumer",
+   "sector": "Personal Products",
+   "rank": 55,
+   "momentum_12_1_pct": 69.9,
+   "prev_rank": 71,
+   "delta": 16
+  },
+  {
+   "nse": "UNIVCABLES",
+   "name": "Universal Cables",
+   "sector": "Industrial Products",
+   "rank": 43,
+   "momentum_12_1_pct": 76.3,
+   "prev_rank": 28,
+   "delta": -15
+  },
+  {
+   "nse": "BLSE",
+   "name": "BLS E-Services",
+   "sector": "IT - Services",
+   "rank": 46,
+   "momentum_12_1_pct": 74.3,
+   "prev_rank": 61,
    "delta": 15
   },
   {
-   "nse": "PANAMAPET",
-   "name": "Panama Petrochem",
-   "sector": "Petroleum Products",
-   "rank": 38,
-   "momentum_12_1_pct": 84.8,
-   "prev_rank": 53,
+   "nse": "SAILIFE",
+   "name": "Sai Life",
+   "sector": "Pharmaceuticals & Biotechnology",
+   "rank": 49,
+   "momentum_12_1_pct": 73.4,
+   "prev_rank": 64,
    "delta": 15
   },
   {
-   "nse": "UNIMECH",
-   "name": "Unimech Aero.",
-   "sector": "Aerospace & Defense",
-   "rank": 44,
-   "momentum_12_1_pct": 79.8,
-   "prev_rank": 59,
+   "nse": "ICIL",
+   "name": "Indo Count Inds.",
+   "sector": "Textiles & Apparels",
+   "rank": 64,
+   "momentum_12_1_pct": 63.7,
+   "prev_rank": 79,
    "delta": 15
   }
  ],
